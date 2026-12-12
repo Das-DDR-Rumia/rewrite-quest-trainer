@@ -1,0 +1,13 @@
+/build/
+/runtime/rq_trainer.asi
+*.obj
+*.pdb
+*.exe
+*.dll
+*.sav
+*.bmp
+*.log
+*.zip
+__pycache__/
+/runtime/_rq_trainer/archive_read_flags.txt
+/runtime/_rq_trainer/backups/
